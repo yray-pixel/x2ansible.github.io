@@ -73,7 +73,7 @@ The output is a complete Ansible role directory with tasks, templates, defaults,
 
 ## Phase 4: Publish
 
-Packages the migrated role into an Ansible project structure (ansible.cfg, collections, inventory, playbooks) and optionally syncs it to Ansible Automation Platform. The first module creates the project skeleton; subsequent modules append their roles and playbooks.
+Makes the migrated Ansible project available in Ansible Automation Platform and publishes its generated AAP Config-as-Code to a configuration repository.
 
 [Detailed Publish documentation]({% link latest/phases/publish.md %})
 

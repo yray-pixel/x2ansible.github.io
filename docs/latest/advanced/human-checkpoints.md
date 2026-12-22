@@ -75,12 +75,11 @@ When AAP integration is configured, the Migrate phase searches your Private Auto
 ## Checkpoint 4: Published Deployment Review
 
 **After**: Publish phase completes
-**Artifact**: Project directory and AAP Project (if configured)
+**Artifact**: AAP Project (if configured) and AAP Config-as-Code commit (if published)
 
 Review that:
-- Project structure follows Ansible conventions
-- Playbooks reference correct roles
-- Collection requirements are complete
+- Generated AAP configuration is committed to the intended repository and branch
+- Published AAP resources reference the correct project, inventory, and playbook
 - AAP Project syncs successfully (if applicable)
 
-**Actions**: Approve for production, re-run publish-project, or adjust configuration.
+**Actions**: Approve for production, re-run the relevant publish operation, or adjust configuration.

@@ -59,7 +59,10 @@ uv run app.py migrate \
   --high-level-migration-plan migration-plan.md \
   --module-migration-plan migration-plan-nginx-multisite.md \
   "Convert nginx-multisite"
-uv run app.py publish-project my-project nginx_multisite
+uv run app.py publish-aap \
+  --target-repo https://github.com/org/my-project.git \
+  --target-branch main \
+  --project-id my-project
 ```
 
 ## Documentation

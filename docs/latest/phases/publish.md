@@ -76,11 +76,8 @@ The template commits and pushes directly to the selected destination branch, cre
 
 ## Review Checklist
 
-- Project structure follows Ansible conventions
-- Playbook references the correct role
-- `collections/requirements.yml` lists required collections
-- `inventory/hosts.yml` contains intended hosts
-- Generated AAP configuration is committed to the intended configuration repository
+- Generated AAP configuration is committed to the intended repository and branch
+- Published AAP resources reference the correct project, inventory, and playbook
 - AAP Project syncs successfully (if using AAP)
 
 ## Key Properties
